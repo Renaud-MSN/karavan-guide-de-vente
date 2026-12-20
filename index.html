@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karavan L'Assistant Commercial</title>
+<meta name="claude:search" content="Assistant de vente pour opticiens sur la marque de lunettes Karavan : présentation de la marque, fiches modèles BASALTE et MALACHITE, arguments de vente en 20 secondes et 1 minute, réponses aux questions clients et quiz. Version de travail en français, blocs de couleurs vives cobalt, orange, violet et sarcelle, pensée pour le téléphone.">
+<style>
+@font-face{font-family:SG;src:url(font.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--cobalt:#1c3fd6;--blue:#2a55e8;--navy:#14226b;--orange:#f26a21;--violet:#6a35a8;--teal:#0e7f7a;--ink:#0d1233;--ground:#f3f1ec;--white:#fff;--muted:#4b5170}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 SG,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--orange);outline-offset:3px}
+header,main,footer{max-width:1040px;margin:0 auto;padding-inline:16px}
+.top{position:sticky;top:0;z-index:6;background:var(--cobalt);color:#fff;box-shadow:0 6px 0 var(--orange)}
+.top div{max-width:1040px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top a.brand{text-decoration:none;font-weight:800;font-size:22px;letter-spacing:.06em;line-height:1}
+.top a.brand small{display:block;font-weight:500;font-size:12px;letter-spacing:.02em;opacity:.9;margin-top:3px}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;color:#fff}
+nav a[aria-current]{background:#fff;color:var(--cobalt)}
+@media(max-width:700px){
+ nav{position:fixed;z-index:7;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+ nav a{font-size:12.5px;text-align:center;padding:14px 2px}
+ nav a[aria-current]{background:var(--orange);color:var(--ink)}
+ footer{padding-bottom:96px}}
+main{padding-block:26px 8px}
+h1{font-size:clamp(44px,12vw,104px);font-weight:800;line-height:.95;letter-spacing:-.025em;margin:0}
+h2{font-size:clamp(26px,5vw,38px);font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:34px 0 14px}
+h3{font-size:19px;font-weight:700;margin:0 0 8px}
+.lead{font-size:clamp(18px,3.4vw,24px);font-weight:500;margin:14px 0 0;max-width:32ch}
+.hero{display:grid;background:var(--cobalt);color:#fff;border-bottom:10px solid var(--orange);position:relative;overflow:hidden}
+.hero .txt{padding:30px 20px 26px;position:relative;z-index:1}
+.hero .txt h1+p{font-size:clamp(22px,5vw,38px);font-weight:300;margin:10px 0 0;letter-spacing:-.01em}
+.hero .vent{height:46px;background:repeating-linear-gradient(0deg,#fff 0 5px,var(--ink) 5px 10px);border-top:10px solid var(--violet)}
+.hero img{display:block;width:100%;height:auto}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:26px;border:6px solid var(--ink)}
+.menu a{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:132px;padding:16px;text-decoration:none;color:#fff;font-weight:800;font-size:clamp(19px,3.6vw,25px);line-height:1.1;border:3px solid var(--ink)}
+.menu a span{font-weight:500;font-size:14px}
+.menu a:hover,.menu a:focus-visible{filter:brightness(1.12)}
+.menu a:nth-child(1){background:var(--cobalt)}.menu a:nth-child(2){background:var(--orange);color:var(--ink)}.menu a:nth-child(3){background:var(--violet)}.menu a:nth-child(4){background:var(--teal)}.menu a:nth-child(5){background:var(--navy)}.menu a:nth-child(6){background:var(--ink)}
+@media(min-width:760px){.menu{grid-template-columns:repeat(3,1fr)}}
+.tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px;margin-bottom:10px;background:var(--ink);color:#fff}
+.tag.arg{background:var(--violet)}.tag.tbc{background:var(--orange);color:var(--ink)}
+.card{background:var(--white);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:20px 18px;margin:22px 8px 22px 0}
+.card p{margin:0 0 12px;max-width:66ch;overflow-wrap:anywhere}.card p:last-child{margin:0}
+.card ul{margin:0;padding-left:20px}.card li{margin-bottom:8px}
+.say{font-weight:700}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));margin-top:20px}
+.tile{display:block;text-decoration:none;background:var(--white);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.tile:hover,.tile:focus-visible{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
+.tile .wall,.stage{background:var(--c);border-bottom:3px solid var(--ink);position:relative}
+.tile .wall{padding:22px 14px 18px}
+.tile figure,.stage figure{margin:0;background:#fff;border:3px solid var(--ink);padding:10px 8px}
+.tile img,.stage img{display:block;width:100%;height:auto}
+.tile img.sm,.stage img.sm{width:120px;max-width:100%;margin:0 auto}
+.tile .noimg{display:flex;align-items:center;justify-content:center;aspect-ratio:845/320;color:var(--muted);font-weight:600;font-size:14px;text-align:center;padding:10px}
+.tile strong{display:block;font-size:22px;font-weight:800;padding:14px 16px 0;letter-spacing:-.01em}
+.tile span.c{display:block;padding:0 16px 16px;color:var(--muted);font-weight:500}
+[data-k=teal]{--c:var(--teal)}[data-k=blue]{--c:var(--blue)}[data-k=cobalt]{--c:var(--cobalt)}[data-k=navy]{--c:var(--navy)}[data-k=orange]{--c:var(--orange)}
+.stage{padding:34px 16px 30px;border:3px solid var(--ink);margin-top:20px}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(90deg,#fff 0 6px,var(--ink) 6px 12px)}
+details{background:var(--white);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);margin:0 8px 22px 0}
+summary{cursor:pointer;font-weight:800;font-size:19px;padding:16px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:26px;line-height:1}details[open] summary::after{content:"–"}
+details[open] summary{background:var(--ink);color:#fff}
+details .in{padding:16px 18px}
+.chips{display:grid;gap:10px;margin-top:12px}
+button.opt{font:inherit;font-weight:600;text-align:left;padding:13px 16px;background:#fff;color:var(--ink);border:3px solid var(--ink);cursor:pointer}
+button.opt:hover{background:#e7ebff}
+button.opt.ok{background:var(--teal);color:#fff}button.opt.ko{background:var(--orange)}
+.muted{color:var(--muted)}
+.back{display:inline-block;margin-top:6px;font-weight:700}
+footer{color:var(--muted);font-size:13.5px;margin-top:40px;padding-block:20px 32px;border-top:6px solid var(--ink)}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="#accueil">KARAVAN<small>L'Assistant Commercial</small></a>
+<nav><a data-tab="accueil" href="#accueil">Accueil</a><a data-tab="modeles" href="#modeles">Modèles</a><a data-tab="arguments" href="#arguments">Arguments</a><a data-tab="reponses" href="#reponses">Réponses</a><a data-tab="formation" href="#formation">Se former</a></nav></div></div>
+<main id="app"></main>
+<footer>Source : page officielle Karavan, Design Eyewear Group. <a href="#sources">Sources</a></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
