@@ -21,7 +21,7 @@ nav{display:flex;gap:4px}
 nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;color:#fff}
 nav a[aria-current]{background:#fff;color:var(--cobalt)}
 @media(max-width:700px){
- nav{position:fixed;z-index:7;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+ nav{position:fixed;z-index:7;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
  nav a{font-size:12.5px;text-align:center;padding:14px 2px}
  nav a[aria-current]{background:var(--orange);color:var(--ink)}
  footer{padding-bottom:96px}}
@@ -39,8 +39,8 @@ h3{font-size:19px;font-weight:700;margin:0 0 8px}
 .menu a{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:132px;padding:16px;text-decoration:none;color:#fff;font-weight:800;font-size:clamp(19px,3.6vw,25px);line-height:1.1;border:3px solid var(--ink)}
 .menu a span{font-weight:500;font-size:14px}
 .menu a:hover,.menu a:focus-visible{filter:brightness(1.12)}
-.menu a:nth-child(1){background:var(--cobalt)}.menu a:nth-child(2){background:var(--orange);color:var(--ink)}.menu a:nth-child(3){background:var(--violet)}.menu a:nth-child(4){background:var(--teal)}.menu a:nth-child(5){background:var(--navy)}.menu a:nth-child(6){background:var(--ink)}
-@media(min-width:760px){.menu{grid-template-columns:repeat(3,1fr)}}
+.menu a:nth-child(1){background:var(--cobalt)}.menu a:nth-child(2){background:var(--orange);color:var(--ink)}.menu a:nth-child(3){background:var(--violet)}.menu a:nth-child(4){background:var(--teal)}.menu a:nth-child(5){background:var(--navy)}.menu a:nth-child(6){background:var(--ink)}.menu a:nth-child(7){background:var(--cobalt)}.menu a:nth-child(8){background:var(--orange);color:var(--ink)}
+@media(min-width:760px){.menu{grid-template-columns:repeat(4,1fr)}}
 .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:4px 9px;margin-bottom:10px;background:var(--ink);color:#fff}
 .tag.arg{background:var(--violet)}.tag.tbc{background:var(--orange);color:var(--ink)}
 .card{background:var(--white);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:20px 18px;margin:22px 8px 22px 0}
@@ -55,6 +55,13 @@ h3{font-size:19px;font-weight:700;margin:0 0 8px}
 .tile figure,.stage figure{margin:0;background:#fff;border:3px solid var(--ink);padding:10px 8px}
 .tile img,.stage img{display:block;width:100%;height:auto}
 .tile img.sm,.stage img.sm{width:120px;max-width:100%;margin:0 auto}
+.fld{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 10px}
+.fld input{flex:1 1 260px;min-width:0;font:inherit;padding:13px 14px;border:3px solid var(--ink);background:#fff;color:var(--ink)}
+.fld button{font:inherit;font-weight:700;padding:13px 22px;background:var(--cobalt);color:#fff;border:3px solid var(--ink);cursor:pointer}
+button.ex{font:inherit;font-weight:600;font-size:15px;text-align:left;padding:10px 14px;background:#fff;color:var(--ink);border:3px solid var(--ink);cursor:pointer;margin:0 8px 10px 0}
+button.ex:hover{background:#e7ebff}
+input:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.ans h2{font-size:18px;margin:0 0 8px}
 .tile .noimg{display:flex;align-items:center;justify-content:center;aspect-ratio:845/320;color:var(--muted);font-weight:600;font-size:14px;text-align:center;padding:10px}
 .tile strong{display:block;font-size:22px;font-weight:800;padding:14px 16px 0;letter-spacing:-.01em}
 .tile span.c{display:block;padding:0 16px 16px;color:var(--muted);font-weight:500}
@@ -78,7 +85,7 @@ footer{color:var(--muted);font-size:13.5px;margin-top:40px;padding-block:20px 32
 </head>
 <body>
 <div class="top"><div><a class="brand" href="#accueil">KARAVAN<small>L'Assistant Commercial</small></a>
-<nav><a data-tab="accueil" href="#accueil">Accueil</a><a data-tab="modeles" href="#modeles">Modèles</a><a data-tab="arguments" href="#arguments">Arguments</a><a data-tab="reponses" href="#reponses">Réponses</a><a data-tab="formation" href="#formation">Se former</a></nav></div></div>
+<nav><a data-tab="accueil" href="#accueil">Accueil</a><a data-tab="recherche" href="#recherche">Rechercher</a><a data-tab="assistant" href="#assistant">Assistant</a><a data-tab="sources" href="#sources">Sources</a></nav></div></div>
 <main id="app"></main>
 <footer>Source : page officielle Karavan, Design Eyewear Group. <a href="#sources">Sources</a></footer>
 <script src="data.js"></script><script src="app.js"></script>
